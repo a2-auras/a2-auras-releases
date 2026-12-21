@@ -19,9 +19,14 @@ for all nine classes. The reference code stays pinned separately.
 The license column identifies the source project's license. It does not establish
 permission from NCSOFT to redistribute game text, images or other game content.
 
-- The only correction in the eight tables is Russian effect 193200002. Its source name
+- The only direct correction in the eight source tables is Russian effect 193200002. Its source name
   is `???`. We kept «Парализующий удар» from 19320000, matching 193200001 and
   193200003. All four have the same English name.
+- The separate `data/local/corrections.json` updates Russian skill and effect names by ID.
+  The December 21 review used the [Aion2DB Global catalog](https://aion2db.online/database/skills?region=GLOBAL&lang=ru),
+  [DBAion2](https://dbaion2.ru/skills/), [Aion2Quest](https://aion2quest.pro/ru/skills) and
+  [Gaming.Tools Global](https://aion2.gaming.tools/ru/skills). The local supplement uses
+  [Единство](https://aion2.gaming.tools/ru/skills/14080000) for the Ranger's Inspiration.
 - The Brawler display name comes from [A2Tools at 1019835](https://github.com/taengu/A2Tools-DPS-Meter/tree/1019835130c029ec64ad28eba693ab8f27918ca7/src/data/i18n/ui), key `FIGHTER`.
 - The optional local `data/a2tools/search_aliases.json` (GPL-3.0) preserves former
   names from the [previous tables](https://github.com/taengu/A2Tools-DPS-Meter/tree/cb61f7b50b6454ffd9a5a0dd7165dda00190e5d5/src/data)
