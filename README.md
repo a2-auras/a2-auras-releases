@@ -8,8 +8,10 @@
 
 ## Установка и обновления
 
-Полные установщики будут доступны в [GitHub Releases](https://github.com/a2-auras/a2-auras-releases/releases)
-после публикации первого выпуска. Выбирайте файл `A2-Auras_<версия>_x64-setup.exe`.
+На [сайте A2 Auras](https://a2-auras.github.io/) нажмите «Скачать» или откройте
+[последний выпуск](https://github.com/a2-auras/a2-auras-releases/releases/latest)
+и выберите файл `A2-Auras_<версия>_x64-setup.exe`. Установка и личное
+некоммерческое использование официальной сборки бесплатны.
 Для отображения игровых событий нужен [Npcap](https://npcap.com/#download).
 Приложение использует WebView2.
 
