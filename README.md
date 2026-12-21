@@ -4,9 +4,11 @@
 умений, эффектов и откатов, выбрать подсветку и звук, расположить ауры
 поверх игры и поделиться набором с другими игроками.
 
+[Сайт A2 Auras](https://a2-auras.github.io/) · [Пример ауры](https://a2-auras.github.io/#demo) · [Инструкция](https://a2-auras.github.io/#install)
+
 ## Установка и обновления
 
-Полные установщики будут доступны в [GitHub Releases](https://github.com/ReezFtw/a2-auras-releases/releases)
+Полные установщики будут доступны в [GitHub Releases](https://github.com/a2-auras/a2-auras-releases/releases)
 после публикации первого выпуска. Выбирайте файл `A2-Auras_<версия>_x64-setup.exe`.
 Для отображения игровых событий нужен [Npcap](https://npcap.com/#download).
 Приложение использует WebView2.
