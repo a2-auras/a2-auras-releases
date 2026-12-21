@@ -1,0 +1,5 @@
+[
+  {"skill": 2011101, "name": "Зелье жизни", "cooldown_ms": 30000, "icon": "A2_LIFE_POTION"},
+  {"skill": 2010101, "name": "Эликсир жизни", "cooldown_ms": 30000, "icon": "A2_LIFE_SERUM"},
+  {"skill": 2020101, "name": "Зелье исцеления", "cooldown_ms": 10000, "icon": "A2_HEALING_POTION"}
+]
