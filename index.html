@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="ru" data-type="software" data-radius="soft">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <meta name="theme-color" content="#070d12">
+  <meta name="description" content="A2 Auras для AION 2 Global. Отслеживайте откаты умений и время эффектов поверх игры. Пример для Волшебника, установка на Windows и ответы на вопросы.">
+  <title>A2 Auras — оверлей для AION 2 Global</title>
+  <meta property="og:title" content="A2 Auras — оверлей для AION 2 Global">
+  <meta property="og:description" content="Настраивайте индикаторы умений, подсветку и звук. Попробуйте пример для Волшебника прямо на странице.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://reezftw.github.io/a2-auras-releases/">
+  <meta property="og:image" content="https://reezftw.github.io/a2-auras-releases/share.jpg">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">К содержанию</a>
+  <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="flame" viewBox="0 0 100 100">
+      <path fill="#ff6424" d="M62 2C41 13 38 38 22 44L19 28C-6 69 21 94 48 94 85 94 99 54 72 26L71 43C60 34 58 16 62 2"/>
+      <path fill="#ffbd36" d="M48 93C16 87 14 62 32 46L31 61Q47 52 54 27C57 46 72 48 73 66Q85 61 82 48C93 72 71 94 48 93"/>
+      <path fill="#fff5c3" d="M48 92Q28 81 45 63L47 73 57 53Q77 83 48 92"/>
+    </symbol>
+  </svg>
+  <header class="nav">
+    <nav class="wrap" aria-label="Основное меню">
+      <a class="brand" href="#top"><img src="logo.svg" width="38" height="38" alt="">A2 Auras</a>
+      <div class="nav-links">
+        <a href="#demo">Пример ауры</a>
+        <a href="#install">Установка</a>
+        <a href="#help">Вопросы</a>
+      </div>
+      <a class="source" href="https://github.com/ReezFtw/a2-auras-releases">GitHub <svg class="icon"><use href="#arrow"/></svg></a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero hero--centred" data-enter aria-labelledby="headline">
+      <div class="wrap">
+        <div class="intro">
+          <div class="platform">AION 2 Global <span></span> Windows 10 и 11 x64</div>
+          <h1 id="headline">Умения и эффекты<br><em>в AION 2</em></h1>
+          <p>Соберите свой оверлей с таймерами откатов и бафов. Выберите, когда подсветить иконку и подать сигнал.</p>
+          <div class="actions">
+            <a class="button main" data-release href="https://github.com/ReezFtw/a2-auras-releases/releases"><svg class="icon"><use href="#arrow"/></svg><span>Открыть выпуски</span></a>
+            <a class="button" href="#install">Как установить <svg class="icon"><use href="#down"/></svg></a>
+          </div>
+          <div class="status" aria-live="polite" data-status>Проверить наличие установщика можно на GitHub.</div>
+        </div>
+        <div class="hero__window" id="demo">
+          <div class="app-frame" data-mode="buffed">
+            <div class="app-title">
+              <strong><img src="logo.svg" width="26" height="26" alt=""> Пример ауры</strong>
+              <span>Волшебник</span>
+            </div>
+            <div class="work">
+              <div class="preview">
+                <div class="aura" aria-hidden="true">
+                  <div class="bars"><i></i><i></i><i></i></div>
+                  <div class="spell">
+                    <svg viewBox="0 0 100 100"><use href="#flame"/></svg>
+                    <b>4,0</b>
+                  </div>
+                </div>
+                <div class="modes" role="group" aria-label="Состояние умения">
+                  <button data-state="cooldown" aria-pressed="false">В откате</button>
+                  <button data-state="ready" aria-pressed="false">Готово</button>
+                  <button data-state="buffed" aria-pressed="true">Все эффекты</button>
+                </div>
+              </div>
+              <div class="triggers">
+                <strong>Адское пламя</strong>
+                <ul>
+                  <li>Усиление стихий <span>8 с</span></li>
+                  <li>Оковы зимы <span>5 с</span></li>
+                  <li>Замедленный урон <span>6 с</span></li>
+                </ul>
+                <p aria-live="polite">Все условия совпали. Выберите «В откате», чтобы увидеть разницу.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="setup" id="install" aria-labelledby="install-title">
+      <div class="wrap split">
+        <div>
+          <h2 id="install-title">Установка<br>и первый запуск</h2>
+          <p>Для знакомства с редактором достаточно Windows 10 или 11 x64. Для работы в игре понадобится ещё и Npcap.</p>
+          <a class="button main" data-release href="https://github.com/ReezFtw/a2-auras-releases/releases"><svg class="icon"><use href="#arrow"/></svg><span>Открыть выпуски</span></a>
+          <div class="status" data-status>Проверить наличие установщика можно на GitHub.</div>
+        </div>
+        <ol>
+          <li><h3>Установите A2 Auras</h3>
+            <p>Запустите установщик с окончанием <code>x64-setup.exe</code>. Если на компьютере нет <a href="https://developer.microsoft.com/microsoft-edge/webview2/">WebView2</a>, для его загрузки потребуется интернет.</p>
+          </li>
+          <li><h3>Подключите игровые события</h3>
+            <p>Установите <a href="https://npcap.com/#download">Npcap</a> и перезапустите A2 Auras. Режим совместимости с WinPcap можно оставить выключенным.</p>
+          </li>
+          <li><h3>Войдите в мир</h3>
+            <p>Запустите AION 2 в оконном режиме без рамки. Войдите за персонажа и проверьте подключение в разделе «Состояние».</p>
+          </li>
+          <li><h3>Разместите первую ауру</h3>
+            <p>В разделе «Ауры» выберите набор. В игре нажмите логотип у края окна или <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd>. Перетащите индикатор и нажмите «Готово».</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+    <section id="help" class="help" aria-labelledby="questions">
+      <div class="wrap split">
+        <div>
+          <h2 id="questions">Вопросы<br>об A2 Auras</h2>
+          <p>Окно редактора можно закрыть крестиком. Оверлей продолжит работать, а открыть редактор снова можно через значок в трее.</p>
+          <a class="button" href="https://github.com/ReezFtw/a2-auras-releases/issues">Сообщить о проблеме <svg class="icon"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="faq">
+          <details open>
+            <summary>Как включить подсветку и звук?</summary>
+            <p>В редакторе откройте «Триггер». Для «Адского пламени» оставьте показ иконки «Всегда». Добавьте проверку готовности умения и три эффекта из <a href="#demo">примера</a>. «Усиление стихий» и «Оковы зимы» проверяйте на себе, «Замедленный урон» — на цели от своего персонажа.</p>
+            <p>В «Условиях» выберите «Все» для этих четырёх проверок. Добавьте подсветку и звук при выполнении. Сигнал прозвучит один раз, когда совпадут все проверки.</p>
+          </details>
+          <details>
+            <summary>Как получить обновление?</summary>
+            <p>Приложение проверяет GitHub при запуске и каждые 10 минут. Нажмите «Обновить» в уведомлении. Вы увидите ход загрузки. После проверки подписей A2 Auras перезапустится.</p>
+            <p>Если выбрали «Позже», откройте «О программе». Для ручной установки выберите «Выход» в трее и запустите новый установщик из <a href="https://github.com/ReezFtw/a2-auras-releases/releases">выпусков GitHub</a>.</p>
+          </details>
+          <details>
+            <summary>Почему не определяется персонаж?</summary>
+            <p>Убедитесь, что установлен Npcap. Запустите A2 Auras до входа в мир. Если персонаж уже в игре, вернитесь к выбору персонажа и войдите снова. Проверьте раздел «Состояние».</p>
+          </details>
+          <details>
+            <summary>Как сохранить ауры и настройки?</summary>
+            <p>Выберите «Выход» в трее и скопируйте папку <code>%APPDATA%\A2Auras</code>. В ней хранятся также ваши изображения и звуки. Отдельным набором аур можно поделиться через строку экспорта.</p>
+          </details>
+          <details>
+            <summary>Какие данные использует приложение?</summary>
+            <p>Для определения умений и эффектов A2 Auras читает входящий игровой трафик через Npcap. Приложение не читает память игры и не управляет персонажем.</p>
+            <p>При проверке обновлений GitHub получает IP-адрес и версию приложения. В настройках можно отключить загрузку игровых иконок с серверов издателя.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="closing">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="logo.svg" width="32" height="32" alt="">A2 Auras</a>
+      <span>Неофициальный проект для AION 2. Не связан с NCSOFT.</span>
+      <a href="https://github.com/ReezFtw/a2-auras-releases/blob/main/NOTICE.md">Источники и лицензии</a>
+    </div>
+  </footer>
+</body>
+</html>
