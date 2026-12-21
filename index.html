@@ -20,7 +20,6 @@
   <script defer src="site.js"></script>
 </head>
 <body id="top">
-  <a class="skip" href="#main">К содержанию</a>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
@@ -33,6 +32,7 @@
     </symbol>
   </svg>
   <header class="nav">
+    <a class="skip" href="#main">К содержанию</a>
     <nav class="wrap" aria-label="Основное меню">
       <a class="brand" href="#top"><img src="logo.svg" width="38" height="38" alt="">A2 Auras</a>
       <div class="nav-links">
@@ -46,7 +46,7 @@
   <main id="main">
     <section class="hero hero--centred" data-enter aria-labelledby="headline">
       <div class="wrap">
-        <div class="intro">
+        <div class="intro hero-text">
           <div class="platform">AION 2 Global <span></span> Windows 10 и 11 x64</div>
           <h1 id="headline">Умения и эффекты<br><em>в AION 2</em></h1>
           <p>Соберите свой оверлей с таймерами откатов и бафов. Выберите, когда подсветить иконку и подать сигнал.</p>
@@ -94,7 +94,7 @@
     <section class="setup" id="install" aria-labelledby="install-title">
       <div class="wrap split">
         <div>
-          <h2 id="install-title">Установка<br>и первый запуск</h2>
+          <h2 id="install-title">Установка <br>и первый запуск</h2>
           <p>Для знакомства с редактором достаточно Windows 10 или 11 x64. Для работы в игре понадобится ещё и Npcap.</p>
           <a class="button main" data-release href="https://github.com/ReezFtw/a2-auras-releases/releases"><svg class="icon"><use href="#arrow"/></svg><span>Открыть выпуски</span></a>
           <div class="status" data-status>Проверить наличие установщика можно на GitHub.</div>
@@ -110,7 +110,7 @@
             <p>Запустите AION 2 в оконном режиме без рамки. Войдите за персонажа и проверьте подключение в разделе «Состояние».</p>
           </li>
           <li><h3>Разместите первую ауру</h3>
-            <p>В разделе «Ауры» выберите набор. В игре нажмите логотип у края окна или <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd>. Перетащите индикатор и нажмите «Готово».</p>
+            <p>В разделе «Ауры» выберите набор. В игре нажмите логотип у края окна или <span class="keys"><kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>F10</kbd></span>. Перетащите индикатор и нажмите «Готово».</p>
           </li>
         </ol>
       </div>
@@ -118,7 +118,7 @@
     <section id="help" class="help" aria-labelledby="questions">
       <div class="wrap split">
         <div>
-          <h2 id="questions">Вопросы<br>об A2 Auras</h2>
+          <h2 id="questions">Вопросы <br>об A2 Auras</h2>
           <p>Окно редактора можно закрыть крестиком. Оверлей продолжит работать, а открыть редактор снова можно через значок в трее.</p>
           <a class="button" href="https://github.com/ReezFtw/a2-auras-releases/issues">Сообщить о проблеме <svg class="icon"><use href="#arrow"/></svg></a>
         </div>
@@ -131,6 +131,7 @@
           <details>
             <summary>Как получить обновление?</summary>
             <p>Приложение проверяет GitHub при запуске и каждые 10 минут. Нажмите «Обновить» в уведомлении. Вы увидите ход загрузки. После проверки подписей A2 Auras перезапустится.</p>
+            <p>Если во время перезапуска соединение с игрой сохранилось, приложение восстановит персонажа, известные откаты и временные эффекты на нём. Цель и состояние боя определятся заново.</p>
             <p>Если выбрали «Позже», откройте «О программе». Для ручной установки выберите «Выход» в трее и запустите новый установщик из <a href="https://github.com/ReezFtw/a2-auras-releases/releases">выпусков GitHub</a>.</p>
           </details>
           <details>

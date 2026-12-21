@@ -122,7 +122,7 @@ em { color: var(--action); font-style: normal }
 .triggers li:last-child::before { background: #ff6646 }
 .triggers span { margin-left: auto; font-variant-numeric: tabular-nums }
 .triggers p { color: #bdc9d7; font-size: 14px; min-height: 4.35em }
-.split { display: grid; grid-template-columns: 40% 52%; justify-content: space-between; align-content: center; min-height: 100svh; padding-block: 92px }
+.split { display: grid; grid-template-columns: 44% calc(50% - 12px); justify-content: space-between; align-content: center; min-height: 100svh; padding-block: 92px }
 .split h2 { font-size: clamp(42px,4.45vw,68px); margin-bottom: 26px }
 .split > div:first-child p { max-width: 385px }
 .split .button { margin: 32px 0 10px }
@@ -135,6 +135,7 @@ ol li { position: relative; padding: 25px 0 29px 64px; counter-increment: step }
 ol li::before { content: counter(step,decimal-leading-zero); position: absolute; left: 0; top: 27px; color: var(--action); font-size: 18px; font-variant-numeric: tabular-nums }
 h3,summary { font-size: clamp(19px,1.55vw,24px); font-weight: 600; letter-spacing: -.027em; line-height: 1.35 }
 .split li p,.faq p { font-size: 16px; line-height: 1.65; margin-top: 12px }
+.keys { white-space: nowrap }
 kbd,code { font: 500 .9em/1.4 Consolas, monospace; overflow-wrap: anywhere; color: var(--ink) }
 kbd { border-radius: 5px; background: #172633; border: 1px solid #39505e; padding: 1px 4px }
 .help { background: #0e191f }
@@ -168,6 +169,16 @@ footer .wrap { min-height: 132px; padding-block: 26px; gap: 14px; color: var(--m
   .hero__window { padding: 22px 18px 56px }
   .intro p { max-width: 540px }
 }
+@media (min-width: 821px) and (max-height: 820px) {
+  :root { --nav: 64px }
+  .intro { padding: 8px 0 16px }
+  h1 { font-size: clamp(46px,6.8vh,56px); margin-block: 10px }
+  .actions { margin: 16px auto 8px }
+  .hero__window { padding-block: 20px 44px }
+  .triggers { padding-block: 16px }
+  .triggers ul { padding-block: 10px }
+  .split { padding-block: 54px }
+}
 @media (max-width: 710px) {
   .nav-links { display: none }
   nav .brand { font-size: 19px }
@@ -195,7 +206,7 @@ footer .wrap { min-height: 132px; padding-block: 26px; gap: 14px; color: var(--m
   .aura { gap: 22px; width: min(70%,214px) }
   .spell { width: 65px }
   .spell b { font-size: 29px }
-  .split h2 { font-size: clamp(34px,9.3vw,48px); margin-bottom: 18px }
+  .split h2 { font-size: clamp(29px,8.35vw,48px); margin-bottom: 18px }
   .split .button { margin-top: 22px }
   ol li { padding-left: 34px }
   ol li::before { font-size: 16px }
