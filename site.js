@@ -1,6 +1,6 @@
 'use strict';
 
-const repo = 'ReezFtw/a2-auras-releases';
+const repo = 'a2-auras/a2-auras-releases';
 const latest = 'https://api.github.com/repos/' + repo + '/releases/latest';
 const buttons = document.querySelectorAll('[data-release]');
 
