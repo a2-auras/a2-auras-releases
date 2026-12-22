@@ -40,6 +40,11 @@ permission from NCSOFT to redistribute game text, images or other game content.
 - `data/a2tools/observations.json` contains effect-to-skill links and two earlier duration
   hints. `durations.json` contains only aggregate timing counts for class effects after
   the December 16 patch.
+- The December 22 catalog review uses aggregated local observations. The supplemental
+  Airborne label for effect 113000381 reuses the game's existing localized status name.
+  Cross-checks include [Aerial Snare](https://aion2.gaming.tools/skills/11300000),
+  [Murderous Burst](https://aion2.gaming.tools/skills/11800000) and
+  [Flame Blessing level durations](https://aion2.gg/database/skills/flame-blessing-16370000).
 - `data/a2tools/supplement.json` adds 87 skill variants and seven effect IDs from
   [Aion-DPS-Meter at 8241321](https://github.com/SkeeveAN/Aion-DPS-Meter/tree/8241321bef7eda8d5bae4746d2330b5388f19c24/Client/assets/aion2/skills)
   (`skill_names.json`, `abnormal_names_en.json` and an icon reference from `buff_names_en.json`).
