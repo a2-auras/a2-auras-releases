@@ -36,7 +36,12 @@ permission from NCSOFT to redistribute game text, images or other game content.
   of these IDs based on the pack, local recordings and checks against Aion-DPS-Meter
   [effect types](https://github.com/SkeeveAN/Aion-DPS-Meter/blob/8241321bef7eda8d5bae4746d2330b5388f19c24/Client/assets/aion2/skills/effect_types.json)
   and [skill types](https://github.com/SkeeveAN/Aion-DPS-Meter/blob/8241321bef7eda8d5bae4746d2330b5388f19c24/Client/assets/aion2/skills/skill_types.json).
+  The December 23 review added 16 selectable effect IDs using local combat events
+  and [Gaming.Tools Global](https://aion2.gaming.tools/skills) skill descriptions.
   The source tables keep all names and metadata for saved documents and diagnostics.
+- The estimated cooldown of Superior Life Potion in `data/consumables.json` is from
+  [Gaming.Tools Global](https://aion2.gaming.tools/items/510126002).
+  Local use events identified the corresponding skill ID 2011102.
 - `data/a2tools/observations.json` contains effect-to-skill links and two earlier duration
   hints. `durations.json` contains only aggregate timing counts for class effects after
   the December 16 patch.
