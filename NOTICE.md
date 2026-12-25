@@ -38,6 +38,11 @@ permission from NCSOFT to redistribute game text, images or other game content.
   and [skill types](https://github.com/SkeeveAN/Aion-DPS-Meter/blob/8241321bef7eda8d5bae4746d2330b5388f19c24/Client/assets/aion2/skills/skill_types.json).
   The December 23 review added 16 selectable effect IDs using local combat events
   and [Gaming.Tools Global](https://aion2.gaming.tools/skills) skill descriptions.
+  A second review on that day added 98 effect IDs using local combat events and skill
+  descriptions from [MetaBot](https://metabot.gg/en/aion-2/skills). Variant lists were
+  compared with the Korean tables of
+  [Waffle Meter](https://github.com/Waffle-ens/waffle_meter/tree/57ce65c862844eadb2a369a5690f4f519c6937a5/dotnet/Assets/json).
+  No text from either source is included.
   The source tables keep all names and metadata for saved documents and diagnostics.
 - The estimated cooldown of Superior Life Potion in `data/consumables.json` is from
   [Gaming.Tools Global](https://aion2.gaming.tools/items/510126002).
@@ -52,11 +57,14 @@ permission from NCSOFT to redistribute game text, images or other game content.
   [Flame Blessing level durations](https://aion2.gg/database/skills/flame-blessing-16370000).
 - `data/a2tools/supplement.json` adds 87 skill variants and seven effect IDs from
   [Aion-DPS-Meter at 8241321](https://github.com/SkeeveAN/Aion-DPS-Meter/tree/8241321bef7eda8d5bae4746d2330b5388f19c24/Client/assets/aion2/skills)
-  (`skill_names.json`, `abnormal_names_en.json` and an icon reference from `buff_names_en.json`).
+  (`skill_names.json` and `abnormal_names_en.json`).
   The [upstream disclaimer](https://github.com/SkeeveAN/Aion-DPS-Meter/blob/8241321bef7eda8d5bae4746d2330b5388f19c24/README.md#disclaimer-and-license)
   limits its MIT license to source code. Game content is excluded.
   Local Russian labels use the A2Tools translations where available. English placeholders
   have local translations for display. Existing icon keys are reused without bundling images.
+  The labels of three availability signals that have no game name (123000001, 173500071
+  and 180800381) were written for this project. The English label of a fourth signal,
+  183300071, was reworded to match them.
 
 | File | Source | License |
 |---|---|---|
